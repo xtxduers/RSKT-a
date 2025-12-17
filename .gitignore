@@ -75,3 +75,6 @@ runs/
 venv/
 .venv/
 env/
+assets/
+README.md
+requirements.txt
