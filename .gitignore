@@ -1,0 +1,77 @@
+[200~# 模型权重和预训练文件（大文件 + 可下载）
+pretrained/
+pretrain/
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# 训练输出 / 实验结果（可重复生成）
+output_*/
+
+# 数据集（通常太大，且可能有版权）
+datasets/
+
+# 缓存和临时文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.cache/
+*.log
+logs/
+runs/                # 如果用 TensorBoard
+
+# 压缩包（如 detectron2.zip 应该通过脚本下载，而非提交）
+*.zip
+*.tar
+*.tar.gz
+
+# 编辑器/IDE 文件
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 环境相关
+venv/
+env/
+.venv/
+.env
+# Output directories
+output_*/
+
+# Pretrained models
+pretrained/
+pretrain/
+*.pth
+*.pt
+*.ckpt
+
+# Datasets (usually too large)
+datasets/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
+*.log
+logs/
+runs/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Environment
+venv/
+.venv/
+env/
