@@ -1,18 +1,28 @@
-[200~# 模型权重和预训练文件（大文件 + 可下载）
+# ======================
+# 深度学习项目 .gitignore
+# 适用于 RSKT-Seg-main
+# ======================
+
+# --- 模型权重与预训练文件 ---
 pretrained/
 pretrain/
 *.pth
 *.pt
 *.ckpt
 *.h5
+*.onnx
+*.pb
 
-# 训练输出 / 实验结果（可重复生成）
+# --- 训练输出与实验结果（可重复生成）---
 output_*/
+vis_*/
+vis_output_*/
+assets/
 
-# 数据集（通常太大，且可能有版权）
+# --- 数据集（通常太大且有版权）---
 datasets/
 
-# 缓存和临时文件
+# --- 缓存与临时文件 ---
 __pycache__/
 *.pyc
 *.pyo
@@ -20,61 +30,42 @@ __pycache__/
 .cache/
 *.log
 logs/
-runs/                # 如果用 TensorBoard
+runs/                # TensorBoard 日志
+.thumbnails/
+*.tmp
+*.temp
 
-# 压缩包（如 detectron2.zip 应该通过脚本下载，而非提交）
+# --- 压缩包与安装包 ---
 *.zip
 *.tar
 *.tar.gz
+*.rar
+detectron2.zip       # 显式忽略项目中的 zip
 
-# 编辑器/IDE 文件
-.vscode/
-.idea/
-*.swp
-.DS_Store
-
-# 环境相关
+# --- Python 虚拟环境 ---
 venv/
 env/
 .venv/
 .env
-# Output directories
-output_*/
+.Python
 
-# Pretrained models
-pretrained/
-pretrain/
-*.pth
-*.pt
-*.ckpt
-
-# Datasets (usually too large)
-datasets/
-
-# Archives
-*.zip
-*.tar
-*.tar.gz
-
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-
-# Logs and temp files
-*.log
-logs/
-runs/
-
-# IDE
+# --- IDE 与编辑器 ---
 .vscode/
 .idea/
+*.swp
 .DS_Store
+*.sublime-project
+*.sublime-workspace
 
-# Environment
-venv/
-.venv/
-env/
-assets/
-README.md
-requirements.txt
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- 其他常见忽略项 ---
+*.so
+*.dll
+*.dylib
+/build/
+/dist/
+*.egg-info/
+vis_output_*/
